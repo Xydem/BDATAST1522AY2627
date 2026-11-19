@@ -1,0 +1,252 @@
+Folder PATH listing for volume Windows-SSD
+Volume serial number is 060A-7EF5
+C:.
+|   .env
+|   .gitignore
+|   docker-compose.yaml
+|   folder_structure
+|   requirements.txt
+|   
++---.venv
+|   |   .gitignore
+|   |   pyvenv.cfg
+|   |   
+|   +---Include
+|   +---Lib
+|   |   (I removed all of this so as to not waste space and time.)
+|   |               
+|   +---Scripts
+|   |       activate
+|   |       activate.bat
+|   |       activate.fish
+|   |       Activate.ps1
+|   |       deactivate.bat
+|   |       debugpy-adapter.exe
+|   |       debugpy.exe
+|   |       dotenv.exe
+|   |       f2py.exe
+|   |       fonttools.exe
+|   |       idna.exe
+|   |       ipython.exe
+|   |       ipython3.exe
+|   |       jupyter-kernel.exe
+|   |       jupyter-kernelspec.exe
+|   |       jupyter-migrate.exe
+|   |       jupyter-run.exe
+|   |       jupyter-troubleshoot.exe
+|   |       jupyter.exe
+|   |       normalizer.exe
+|   |       numpy-config.exe
+|   |       pip.exe
+|   |       pip3.13.exe
+|   |       pip3.exe
+|   |       pyftmerge.exe
+|   |       pyftsubset.exe
+|   |       pygmentize.exe
+|   |       python.exe
+|   |       pythonw.exe
+|   |       ttx.exe
+|   |       
+|   \---share
+|       +---jupyter
+|       |   \---kernels
+|       |       \---python3
+|       |               kernel.json
+|       |               logo-32x32.png
+|       |               logo-64x64.png
+|       |               logo-svg.svg
+|       |               
+|       \---man
+|           \---man1
+|                   ipython.1
+|                   ttx.1
+|                   
++---configs
+|   +---hdfs-configs
+|   |       core-site.xml
+|   |       hdfs-site.xml
+|   |       log4j.properties
+|   |       
+|   \---yarn-configs
+|           mapred-site.xml
+|           yarn-site.xml
+|           
++---datanode1_data
+|   \---current
+|       |   VERSION
+|       |   
+|       \---BP-24318867-172.18.0.4-1794513442079
+|           |   scanner.cursor
+|           |   
+|           +---current
+|           |   |   dfsUsed
+|           |   |   VERSION
+|           |   |   
+|           |   +---finalized
+|           |   |   \---subdir0
+|           |   |       \---subdir0
+|           |   |               blk_1073741825
+|           |   |               blk_1073741825_1001.meta
+|           |   |               blk_1073741845
+|           |   |               blk_1073741845_1021.meta
+|           |   |               blk_1073741847
+|           |   |               blk_1073741847_1023.meta
+|           |   |               blk_1073741849
+|           |   |               blk_1073741849_1025.meta
+|           |   |               
+|           |   \---rbw
+|           \---tmp
++---datanode2_data
+|   \---current
+|       |   VERSION
+|       |   
+|       \---BP-24318867-172.18.0.4-1794513442079
+|           |   scanner.cursor
+|           |   
+|           +---current
+|           |   |   dfsUsed
+|           |   |   VERSION
+|           |   |   
+|           |   +---finalized
+|           |   |   \---subdir0
+|           |   |       \---subdir0
+|           |   \---rbw
+|           \---tmp
++---datanode3_data
+|   \---current
+|       |   VERSION
+|       |   
+|       \---BP-24318867-172.18.0.4-1794513442079
+|           |   scanner.cursor
+|           |   
+|           +---current
+|           |   |   dfsUsed
+|           |   |   VERSION
+|           |   |   
+|           |   +---finalized
+|           |   |   \---subdir0
+|           |   |       \---subdir0
+|           |   |               blk_1073741825
+|           |   |               blk_1073741825_1001.meta
+|           |   |               blk_1073741845
+|           |   |               blk_1073741845_1021.meta
+|           |   |               blk_1073741847
+|           |   |               blk_1073741847_1023.meta
+|           |   |               blk_1073741849
+|           |   |               blk_1073741849_1025.meta
+|           |   |               
+|           |   \---rbw
+|           \---tmp
++---evidence
+|   +---update1
+|   |   |   CA1_hdfs-fsck_evidence.png
+|   |   |   CA1_nodeSpecifications_evidence.png
+|   |   |   config-justification.md
+|   |   |   debugging_journal.md
+|   |   |   firstCompose.mp4
+|   |   |   output_from_mrjob.txt
+|   |   |   update1.mp4
+|   |   |   
+|   |   \---raw
+|   |           CommandsRaw.txt
+|   |           firstCompose-1.mp4
+|   |           firstCompose-2.mp4
+|   |           firstCompose-3.mp4
+|   |           update1-1.mp4
+|   |           update1-10.mp4
+|   |           update1-11.mp4
+|   |           update1-2.mp4
+|   |           update1-3.mp4
+|   |           update1-4.mp4
+|   |           update1-5.mp4
+|   |           update1-6.mp4
+|   |           update1-7.mp4
+|   |           update1-8.mp4
+|   |           update1-9.mp4
+|   |           
+|   \---update2
+|       |   Screenshot 2026-11-17 142321.png
+|       |   
+|       \---raw
++---legacy
+|   \---namenode
+|           Dockerfile
+|           
++---namenode_data
+|   \---current
+|           edits_0000000000000000001-0000000000000000001
+|           edits_0000000000000000002-0000000000000000002
+|           edits_inprogress_0000000000000000003
+|           fsimage_0000000000000000000
+|           fsimage_0000000000000000000.md5
+|           fsimage_0000000000000000002
+|           fsimage_0000000000000000002.md5
+|           seen_txid
+|           VERSION
+|           
++---src
+|   |   check_eda_clean.ipynb
+|   |   datagov_download.py
+|   |   extract_data.py
+|   |   lta_data_download.py
+|   |   
+|   \---data
+|       |   bus_od_202608.zip
+|       |   bus_od_202608_origin_destination_bus_202608.csv
+|       |   bus_od_202609.zip
+|       |   bus_od_202609_origin_destination_bus_202609.csv
+|       |   bus_od_202610.zip
+|       |   bus_od_202610_origin_destination_bus_202610.csv
+|       |   bus_stops.csv
+|       |   carpark_20260901_20260930.csv
+|       |   rainfall_20260901_20260930.csv
+|       |   
+|       \---clean
+|               bus_od.csv
+|               bus_stops.csv
+|               carpark.csv
+|               manifest.csv
+|               quarantine_bus_od.csv
+|               quarantine_bus_stops.csv
+|               quarantine_carpark.csv
+|               quarantine_rainfall.csv
+|               rainfall.csv
+|               weather_stations.csv
+|               
++---submit
+|   \---update1
+|           RyanChia-2518622-ChanJunKaiJayden.zip
+|           
+\---userfiles
+    |   mrjob.conf
+    |   output.txt
+    |   wordcount.py
+    |   
+    +---data
+    |   |   test.txt
+    |   |   
+    |   +---canonical
+    |   |       bus_od.csv
+    |   |       bus_stops.csv
+    |   |       carpark.csv
+    |   |       rainfall.csv
+    |   |       weather_stations.csv
+    |   |       
+    |   +---metadata
+    |   |       manifest.csv
+    |   |       
+    |   +---quarantine
+    |   |       quarantine_bus_od.csv
+    |   |       quarantine_bus_stops.csv
+    |   |       quarantine_carpark.csv
+    |   |       quarantine_rainfall.csv
+    |   |       
+    |   \---raw
+    |           bus_od_202608_origin_destination_bus_202608.csv
+    |           bus_od_202609_origin_destination_bus_202609.csv
+    |           bus_od_202610_origin_destination_bus_202610.csv
+    |           bus_stops.csv
+    |           carpark_20260901_20260930.csv
+    |           rainfall_20260901_20260930.csv
+    |           
+    \---utilities

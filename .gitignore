@@ -9,6 +9,8 @@ datanode*_data/
 userfiles/*.txt
 userfiles/data/*
 
+src/data/*
+
 evidence/*
 
 submit/update1/*
