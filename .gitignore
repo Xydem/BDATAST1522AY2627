@@ -11,6 +11,11 @@ userfiles/data/*
 
 src/data/*
 
+userfiles/notebooks/m*_test/
+userfiles/notebooks/sg*_test/
+
+userfiles/results/*
+
 evidence/*
 
 submit/update1/*
